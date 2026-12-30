@@ -79,7 +79,7 @@ The notebook downloads the data itself. If Inside Airbnb has removed these snaps
 ## What's in here
 
 ```
-├── FinalProject.ipynb
+├── Pricing Across Borders.ipynb
 └── README.md
 ```
 
